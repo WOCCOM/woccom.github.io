@@ -1,0 +1,84 @@
+%=====================================================================
+%  WOCCOM 2027 -- Abstract Template (LaTeX)
+%
+%  Instructions for authors
+%  ------------------------
+%  * Use this file as is. Do not change the page size, margins, fonts,
+%    font sizes or spacing.
+%  * Replace the text in [square brackets] with your own content and
+%    delete the brackets.
+%  * Abstract body: 250-300 words, one paragraph, no headings,
+%    no citations, no figures or tables, no footnotes.
+%  * Keywords: 3 to 5, separated by semicolons.
+%  * Underline the presenting author and mark the corresponding
+%    author with an asterisk (they may be the same person).
+%  * The abstract must fit on ONE page.
+%  * Submit BOTH the .tex source and the compiled PDF, named
+%    WOCCOM2027_<SurnameOfPresentingAuthor>.pdf
+%  * Compile with pdflatex. No additional packages are needed.
+%=====================================================================
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}                 % Times text and maths
+\usepackage[top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+% ----- Conference header (do not edit) -----------------------------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancyhead[L]{\small WOCCOM 2027}
+\fancyhead[R]{\small  \,$\cdot$\, 29 June - 01 July 2027 \,$\cdot$\, Durban, South Africa.}
+
+% ----- Helper commands (do not edit) -------------------------------
+\newcommand{\presenting}[1]{\underline{#1}}   % presenting author
+\newcommand{\corr}{$^{*}$}                    % corresponding author mark
+\newcommand{\aff}[1]{$^{\,#1}$}               % affiliation superscript
+%====================================================================
+
+\begin{document}
+
+% ----- TITLE: 14 pt bold, centred, sentence case, max two lines ----
+\begin{center}
+	{\fontsize{14}{17}\selectfont\bfseries
+	[Title of the abstract in sentence case: concise, specific, no more than three lines]}\\[1.2em]
+
+% ----- AUTHORS: Given name Surname; underline presenter; * = corresponding
+	{\normalsize
+	\presenting{First Author}\aff{1,*}, \;
+	Second Author\aff{1,2}, \;
+	Third Author\aff{3}}\\[0.8em]
+
+% ----- AFFILIATIONS: 9 pt; one line each; department, institution, city, country
+	{\small
+	\aff{1}[Department, Institution, City, Country]\\[0.15em]
+	\aff{2}[Department, Institution, City, Country]\\[0.15em]
+	\aff{3}[Department, Institution, City, Country]\\[0.5em]
+	\corr\,Corresponding author: \href{mailto:email@institution.edu}{[email@institution.edu]}\quad
+	Presenting author underlined.}
+\end{center}
+
+\vspace{0.8em}
+\begin{center}{\large\bfseries Abstract}\end{center}
+\vspace{-0.2em}
+
+% ----- ABSTRACT BODY: 250-300 words, single paragraph, justified ---
+[Replace this paragraph with your abstract. State the problem and why it matters in one or two sentences. Describe the approach: the model, the method, the data or the experiment, in enough detail that a reader can judge its novelty. Report the principal results with specifics where possible, including numbers, trends, and comparisons with existing work. Close with the significance or implications. Do not include citations, figures, tables, footnotes or sub-headings. The abstract must be a maximum of 250 words and the whole document must fit on one page. Equations may be used sparingly where they clarify the contribution, for example $\partial_t u + \nabla\cdot(\mathbf{F}(u)) = 0$, but they should not substitute for a description of the method in words.]
+
+\vspace{0.6em}
+\textbf{Keywords:} [keyword one]; [keyword two]; [keyword three]; [keyword four]; [keyword five]
+
+\vspace{0.6em}
+\textbf{Preferred presentation:} [Oral]
+
+\vspace{0.3em}
+%\textbf{Topic area:} [Choose one from the list on the conference website]
+
+\end{document}
